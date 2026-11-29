@@ -79,7 +79,7 @@ kvs:
     local:
       base-path: ${KVS_STORAGE_PATH:../file-vault}
     s3:
-      bucket: ${KVS_STORAGE_BUCKET:}
+      bucket-prefix: ${KVS_STORAGE_BUCKET_PREFIX:}
       region: ${KVS_STORAGE_REGION:ap-south-1}
       prefix: ${KVS_STORAGE_PREFIX:}
       endpoint: ${KVS_STORAGE_ENDPOINT:}
