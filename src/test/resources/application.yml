@@ -23,7 +23,7 @@ kvs:
     resolver: static
   access-rules:
     path: /api/v1/admissions/access-rules
-    base-package: com.kvs.admission
+    base-package: com.kvs.erp.admission
 
 logging:
   level:

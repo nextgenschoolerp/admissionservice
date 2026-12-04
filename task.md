@@ -9,7 +9,7 @@ Execution of the `BRD_API_Generate` skill for **Module 02** based on [`story/mod
 - **User Stories**: `US-02001` … `US-02020` (the 20 base stories, scenario 1 of each) and `US-02021` … `US-02100` (80 scenario variations). `ScenarioActorAccessTest` checks the actor decision of every story from US-02011 to US-02100 (90 cases). The BRD's 1,000 entries are 50 variations of the 20 base stories.
 - **Module**: `02` — Admission Management, Lead CRM & Student Recruitment Pipeline
 - **Target Microservice**: `admissionservice`
-- **Base Package**: `com.kvs.admission`
+- **Base Package**: `com.kvs.erp.admission`
 - **Allocated Server Port**: `8083`, context path `/admissionservice` ([`application.yml`](src/main/resources/application.yml), `SERVER_PORT` / `SERVER_CONTEXT_PATH`). Test port `18083`.
 - **Database**: shared PostgreSQL database `authservice` (as authservice, studentservice, financeservice and examservice), tables created by Hibernate `ddl-auto: update`; existing databases also need the one-off enum upgrade script (§4, Step 9)
 - **Service Lifecycle Status**:

@@ -100,7 +100,7 @@ kvs:
   # Shared GET …/access-rules (ms-core): endpoints with the permissions and roles their @PreAuthorize allows
   access-rules:
     path: /api/v1/admissions/access-rules
-    base-package: com.kvs.admission
+    base-package: com.kvs.erp.admission
   # Shared WhatsApp/email provider settings (ms-core com.kvs.core.notification). LOG = log only, no message is sent.
   notification:
     whatsapp:
