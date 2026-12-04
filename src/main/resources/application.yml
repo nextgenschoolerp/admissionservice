@@ -66,7 +66,7 @@ admission:
       cron: "0 30 6 * * *"
 
 kvs:
-  # Schema-per-school routing (database/tenant-split, school_webapp/docs/tenant-schema-split-plan.md).
+  # Schema-per-school routing (database/tenant-split, docs/plans/03-tenant-schema-split-plan.md).
   # Leave off until the database has been split; when on, Hibernate ddl-auto is forced to none.
   tenancy:
     enabled: ${KVS_TENANCY_ENABLED:true}
@@ -92,7 +92,7 @@ kvs:
   internal:
     # same value as authservice kvs.internal.key: lets a scheduled job send without a signed-in user
     key: ${KVS_INTERNAL_KEY:schoolerp-dev-internal-key}
-  # RBAC (school_webapp/docs/rbac-migration-log.md): endpoints check permission codes (config/AdmissionPerms);
+  # RBAC (docs/rbac-migration-log.md): endpoints check permission codes (config/AdmissionPerms);
   # ms-core loads each school's role → permission map from authservice (GET /internal/v1/role-grants, internal key above).
   rbac:
     resolver: ${KVS_RBAC_RESOLVER:http}
